@@ -1,6 +1,7 @@
 ## Hi there 👋
 
 My name is Angie and I am a Digital Humanist working in ICT Research and Development.
+I also have a podcast where I talk about antiques and art, and my own online antiques shop!
 
 ---
 

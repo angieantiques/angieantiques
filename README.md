@@ -51,13 +51,13 @@ My name is Angie and I am a Digital Humanist working in ICT Research and Develop
 ## 🧠 Skills & Technologies
 
 - **Programming Languages:**  
-  `Python`, `C++`, `C#`, `Java`, `JavaScript`, `HTML`, `SQL`, `.NET`, `Swift`, `MATLAB`, `Flutter`, `Jinja`
+  `Python`, `HTML`,`Jinja`
 
 - **Specialties:**  
-  AI & Machine Learning, Automation, Cloud & API Integration, DevOps, Game Development with Unity, Data Science (Jupyter), Arduino, and Music Technology
+  AI & Machine Learning, Automation, Cloud & API Integration, and Music Technology
 
 - **Tools & Frameworks:**  
-  Unity, Blender, Rewst, WHMCS, Plesk, Angular
+  Unity, Rewst, WHMCS, Plesk, Angular, Krita
 
 - **Languages:**  
   🇮🇹 Italian (Native), 🇬🇧 English (C2 - Cambridge Proficiency)   
@@ -65,10 +65,6 @@ My name is Angie and I am a Digital Humanist working in ICT Research and Develop
 ---
 
 ## 🏅 Licenses & Certifications
-
-- **Software Engineer** – *HackerRank*  
-  *Issued Aug 2025*  
-  [Show credential](https://www.hackerrank.com/certificates/iframe/f33082d83671)  
 
 - **Automation Practitioner** – *Rewst*  
   *Issued Jul 2025*  

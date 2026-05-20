@@ -30,7 +30,7 @@ My name is Angie and I am a Digital Humanist working in ICT Research and Develop
   * **Languages:** English, Spanish, German.         
   * **Final Project:** *"Children of the Grave"*       
 
-* **🎹 A-Levels in Piano** `[EQF 3]`
+* **🎹 A-Levels in Piano** `[EQF 3]`     
   *Trinity College London* | *2020*    
 
 ---

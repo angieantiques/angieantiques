@@ -5,7 +5,7 @@ I also have a podcast where I talk about antiques and art, and my own online ant
 
 ---
 
-* **🏛️ M.Sc. in Cultural Heritage in the Digital Era (LM-43 Digital Humanities)** `[EQF 7]`          
+* **🏛️ M.A. in Cultural Heritage in the Digital Era (LM-43 Digital Humanities)** `[EQF 7]`          
   *UniNettuno* | *Expected 2027*                 
   * **Curriculum:** Archaeological and museum heritage within digital humanities.          
 
